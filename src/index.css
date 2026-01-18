@@ -1,0 +1,23 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+*{
+  padding: 0px;
+  margin: 0px;
+   font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
+  
+}
+#bgimg{
+  background-image: url('https://cdn.pixabay.com/photo/2019/12/02/21/39/soccer-4668779_640.jpg');
+  height: 500px;
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat;
+}
+#aboutimg{
+  opacity: 0.8;
+}
+
