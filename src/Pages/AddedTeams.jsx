@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { deleteHistoryAPI, getHIstoryAPI } from '../services/allAPI'
 import { Box, Button, Card, Stack, TextField, Typography } from '@mui/material'
-import Edit from '../Components/Edit'
 import IconButton from '@mui/material/IconButton';
 import { IoIosFootball } from "react-icons/io";
 import Toolbar from '@mui/material/Toolbar';
